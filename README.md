@@ -5,7 +5,7 @@
 - **Official Website (6 Languages):** https://zamyuauto.com/ (`EN` · `ZH` · `ES` · `FR` · `RU` · `AR`)
 - **Free 28-Country Car Import Compliance & Age Checker:** https://zamyuauto.com/import-checker.html
 - **2026 Vehicle Comparison VS Matrix (13 Pairs + 38-Model Tool):** https://zamyuauto.com/compare.html
-- **Nigeria 2026 LHD Export & Compliance Hub:** https://zamyuauto.com/market-nigeria.html
+- **2026 Country B2B Export Hubs (6 Languages):** [UAE](https://zamyuauto.com/market-uae.html) · [Saudi Arabia](https://zamyuauto.com/market-saudi.html) · [Uzbekistan](https://zamyuauto.com/market-uzbekistan.html) · [Egypt](https://zamyuauto.com/market-egypt.html) · [Nigeria](https://zamyuauto.com/market-nigeria.html)
 - **28-Market Import & Customs Compliance Guides:** https://zamyuauto.com/guides/
 - **Active B2B Export Catalog:** https://zamyuauto.com/vehicles.html
 - **Company Registration & Dual-Entity Disclosures:** https://zamyuauto.com/about.html
